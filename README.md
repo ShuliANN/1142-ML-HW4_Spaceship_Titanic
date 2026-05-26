@@ -22,8 +22,7 @@
   ```
   data/
     ├─ train.csv            # 訓練資料（含 Transported 目標欄位）
-    ├─ test.csv             # 測試資料（不含 Transported）
-    └─ sample_submission.csv  # 提交格式範例
+    └─ test.csv             # 測試資料（不含 Transported）
   sample_code.ipynb
   ```
 
